@@ -1,0 +1,583 @@
+[survey]
+id = "cpq_v1"
+title = "Calm Profile Questionnaire"
+version = "1.0"
+css_file = "calm.css"
+default_show = "standalone"
+description = "A strength-based wellbeing measure for the Meditating with Jesus pilot."
+
+[scoring]
+direction_normal = "increasing"
+direction_reverse = "decreasing"
+
+[[question]]
+id = "intro_standalone"
+text = """
+<img src="Calm_wide.png" style="display:block; margin:0 auto 1rem auto; max-width:80%;">
+<p>Inspired by the DASS-21 and PC-PTSD</p>"""
+type = "intro_standalone"
+
+[[question]]
+id = "intro_series"
+text = """
+<img src="Calm_wide.png" style="display:block; margin:0 auto 1rem auto; max-width:80%;">
+<p>Welcome to the Calm Profile Questionnaire</p>
+<p>This will take about 10 minutes</p>
+<p>Please read each statement and choose how much the statement applied to you <b>over the past week.</b>. There are no right or wrong answers. Do not spend too much time on any statement.</p> 
+<p><em>The rating scale is as follows:</em><br />
+0 Did not apply to me at all - NEVER <br />
+1 Applied to me to some degree, or some of the time - SOMETIMES <br />
+2 Applied to me to a considerable degree, or a good part of time - OFTEN <br />
+3 Applied to me very much, or most of the time - ALMOST ALWAYS</p>"""
+type = "intro_series"
+
+[[question]]
+id = "cpq_01"
+text = "Over the past week, I could bring myself back to a calm state when things were busy."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Calm"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_02"
+text = "Over the past week, I could keep my attention gently on what I was doing."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Presence"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_03"
+text = "Over the past week, I noticed and appreciated positive moments in my day."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Uplift"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_04"
+text = "Over the past week, I could think about past difficult events without feeling overwhelmed."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Integration"
+direction_2 = "rev"
+group_2 = "P"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_05"
+text = "Over the past week, I felt able to stay with the present moment."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Presence"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_06"
+text = "Over the past week, I could get myself started on tasks when I needed to."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Engagement"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_07"
+text = "Over the past week, I stayed connected to what was happening now, even when reminded of the past."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Presence"
+direction_2 = "rev"
+group_2 = "P"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_08"
+text = "Over the past week, I maintained a steady inner composure through the day."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Calm"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_09"
+text = "Over the past week, I felt safe and secure in my surroundings."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Safety"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_10"
+text = "Over the past week, I moved through the day with a sense of natural ease."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Ease"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_11"
+text = "Over the past week, I moved through my day with a sense of inner safety."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Safety"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_12"
+text = "Over the past week, I reacted to sudden noises or surprises in a calm, predictable way."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Steadiness"
+direction_2 = "rev"
+group_2 = "P"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_13"
+text = "Over the past week, I had a sense of direction about where my life is heading."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Purpose"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_14"
+text = "Over the past week, I responded to situations in a balanced, measured way."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Steadiness"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_15"
+text = "Over the past week, I could relax my body and mind when I chose to."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Ease"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_16"
+text = "Over the past week, I felt safe in my body, even in unfamiliar situations."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Safety"
+direction_2 = "rev"
+group_2 = "P"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_17"
+text = "Over the past week, I felt able to experience small joys when they appeared."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Uplift"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_18"
+text = "Over the past week, I felt emotionally steady, even when plans changed suddenly."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Steadiness"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_19"
+text = "Over the past week, my body felt physically steady and comfortable."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Steadiness"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_20"
+text = "Over the past week, I stayed involved in activities that are important to me."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Engagement"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_21"
+text = "Over the past week, I felt generally positive about myself and other people."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Connection"
+direction_2 = "rev"
+group_2 = "P"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_22"
+text = "Over the past week, I felt like I was a person of worth and value."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Connection"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_23"
+text = "Over the past week, I was able to unwind without much effort."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Ease"
+direction_2 = "rev"
+group_2 = "S"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_24"
+text = "Over the past week, I could bring my focus back when my mind started to wander."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Presence"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_25"
+text = "Over the past week, I generally expected things to go smoothly."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Safety"
+direction_2 = "rev"
+group_2 = "A"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "cpq_26"
+text = "Over the past week, my actions felt connected to values that matter to me."
+type = "likert"
+choices = [
+    "Never",
+    "Sometimes",
+    "Often",
+    "Almost Always",
+]
+direction = "normal"
+group = "Purpose"
+direction_2 = "rev"
+group_2 = "D"
+value_map = [
+    0,
+    1,
+    2,
+    3,
+]
+
+[[question]]
+id = "submit_standalone"
+text = "<p>Thank you for completing this questionnaire.</p>"
+type = "submit_standalone"

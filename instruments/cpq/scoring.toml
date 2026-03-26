@@ -1,0 +1,539 @@
+[scoring]
+direction_normal = "increasing"
+direction_reverse = "decreasing"
+
+[[group]]
+name = "Calm"
+questions = [
+    "cpq_01",
+    "cpq_08",
+]
+direction = [
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Presence"
+questions = [
+    "cpq_02",
+    "cpq_05",
+    "cpq_07",
+    "cpq_24",
+]
+direction = [
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Uplift"
+questions = [
+    "cpq_03",
+    "cpq_17",
+]
+direction = [
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Integration"
+questions = ["cpq_04"]
+direction = ["normal"]
+value_map = [[
+    0,
+    1,
+    2,
+    3,
+]]
+
+[[group]]
+name = "Engagement"
+questions = [
+    "cpq_06",
+    "cpq_20",
+]
+direction = [
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Safety"
+questions = [
+    "cpq_09",
+    "cpq_11",
+    "cpq_16",
+    "cpq_25",
+]
+direction = [
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Ease"
+questions = [
+    "cpq_10",
+    "cpq_15",
+    "cpq_23",
+]
+direction = [
+    "normal",
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Steadiness"
+questions = [
+    "cpq_12",
+    "cpq_14",
+    "cpq_18",
+    "cpq_19",
+]
+direction = [
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Purpose"
+questions = [
+    "cpq_13",
+    "cpq_26",
+]
+direction = [
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "Connection"
+questions = [
+    "cpq_21",
+    "cpq_22",
+]
+direction = [
+    "normal",
+    "normal",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "[group_2] S"
+questions = [
+    "cpq_01",
+    "cpq_08",
+    "cpq_10",
+    "cpq_14",
+    "cpq_15",
+    "cpq_18",
+    "cpq_23",
+]
+direction = [
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "[group_2] A"
+questions = [
+    "cpq_02",
+    "cpq_05",
+    "cpq_09",
+    "cpq_11",
+    "cpq_19",
+    "cpq_24",
+    "cpq_25",
+]
+direction = [
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "[group_2] D"
+questions = [
+    "cpq_03",
+    "cpq_06",
+    "cpq_13",
+    "cpq_17",
+    "cpq_20",
+    "cpq_22",
+    "cpq_26",
+]
+direction = [
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]
+
+[[group]]
+name = "[group_2] P"
+questions = [
+    "cpq_04",
+    "cpq_07",
+    "cpq_12",
+    "cpq_16",
+    "cpq_21",
+]
+direction = [
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+    "rev",
+]
+value_map = [
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+    [
+    0,
+    1,
+    2,
+    3,
+],
+]

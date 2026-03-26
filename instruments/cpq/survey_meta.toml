@@ -1,0 +1,6 @@
+id = "cpq"
+title = "Calm Profile Questionnaire"
+version = "1.0"
+css_file = "calm.css"
+default_show = "standalone"
+description = "A strength-based wellbeing measure for the Meditating with Jesus pilot."

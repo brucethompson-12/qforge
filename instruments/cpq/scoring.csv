@@ -1,0 +1,15 @@
+group,group_type,questions,operation,multiplier,band_mild,band_moderate,band_severe,band_extreme,threshold_logic,report_label,notes
+Calm,cpq_subscale,cpq_01|cpq_08,average,1,,,,,,Calm Score,Strength-based average 0-3
+Presence,cpq_subscale,cpq_02|cpq_05|cpq_07|cpq_24,average,1,,,,,,Presence Score,Strength-based average 0-3
+Uplift,cpq_subscale,cpq_03|cpq_17,average,1,,,,,,Uplift Score,Strength-based average 0-3
+Integration,cpq_subscale,cpq_04,average,1,,,,,,Integration Score,Single item confirmed intentional
+Engagement,cpq_subscale,cpq_06|cpq_20,average,1,,,,,,Engagement Score,Strength-based average 0-3
+Safety,cpq_subscale,cpq_09|cpq_11|cpq_16|cpq_25,average,1,,,,,,Safety Score,Strength-based average 0-3
+Ease,cpq_subscale,cpq_10|cpq_15|cpq_23,average,1,,,,,,Ease Score,Strength-based average 0-3
+Steadiness,cpq_subscale,cpq_12|cpq_14|cpq_18|cpq_19,average,1,,,,,,Steadiness Score,Strength-based average 0-3
+Purpose,cpq_subscale,cpq_13|cpq_26,average,1,,,,,,Purpose Score,Strength-based average 0-3
+Connection,cpq_subscale,cpq_21|cpq_22,average,1,,,,,,Connection Score,Strength-based average 0-3
+D,dass_severity,cpq_03|cpq_06|cpq_13|cpq_17|cpq_20|cpq_22|cpq_26,sum_x2,2,10,14,21,28,,Depression,DASS-21 Depression. Normal 0-9 Mild 10-13 Moderate 14-20 Severe 21-27 Extremely Severe 28+
+A,dass_severity,cpq_02|cpq_05|cpq_09|cpq_11|cpq_19|cpq_24|cpq_25,sum_x2,2,8,10,15,20,,Anxiety,DASS-21 Anxiety. Normal 0-7 Mild 8-9 Moderate 10-14 Severe 15-19 Extremely Severe 20+
+S,dass_severity,cpq_01|cpq_08|cpq_10|cpq_14|cpq_15|cpq_18|cpq_23,sum_x2,2,15,19,26,34,,Stress,DASS-21 Stress. Normal 0-14 Mild 15-18 Moderate 19-25 Severe 26-33 Extremely Severe 34+
+P,pcptsd5,cpq_04|cpq_07|cpq_12|cpq_16|cpq_21,threshold_sum,1,,,,3,gte,PC-PTSD-5 Screen,Screen positive if sum >= 3. Report Positive or Negative.

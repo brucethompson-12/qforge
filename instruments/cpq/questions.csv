@@ -1,0 +1,39 @@
+id,text,qtype,choices,direction,group,direction_2,group_2,show_if,scale_min_label,scale_mid_label,scale_max_label,value_map,flag,flag_condition,notes
+intro_standalone,"<img src=""Calm_wide.png"" style=""display:block; margin:0 auto 1rem auto; max-width:80%;"">
+<p>Inspired by the DASS-21 and PC-PTSD</p>",intro_standalone,,,,,,,,,,,,,"Axis is ""group"""
+intro_series,"<img src=""Calm_wide.png"" style=""display:block; margin:0 auto 1rem auto; max-width:80%;"">
+<p>Welcome to the Calm Profile Questionnaire</p>
+<p>This will take about 10 minutes</p>
+<p>Please read each statement and choose how much the statement applied to you <b>over the past week.</b>. There are no right or wrong answers. Do not spend too much time on any statement.</p> 
+<p><em>The rating scale is as follows:</em><br />
+0 Did not apply to me at all - NEVER <br />
+1 Applied to me to some degree, or some of the time - SOMETIMES <br />
+2 Applied to me to a considerable degree, or a good part of time - OFTEN <br />
+3 Applied to me very much, or most of the time - ALMOST ALWAYS</p>",intro_series,,,,,,,,,,,,,
+cpq_01,"Over the past week, I could bring myself back to a calm state when things were busy.",likert,Never|Sometimes|Often|Almost Always,normal,Calm,rev,S,,,,,"0,1,2,3",,,
+cpq_02,"Over the past week, I could keep my attention gently on what I was doing.",likert,Never|Sometimes|Often|Almost Always,normal,Presence,rev,A,,,,,"0,1,2,3",,,
+cpq_03,"Over the past week, I noticed and appreciated positive moments in my day.",likert,Never|Sometimes|Often|Almost Always,normal,Uplift,rev,D,,,,,"0,1,2,3",,,
+cpq_04,"Over the past week, I could think about past difficult events without feeling overwhelmed.",likert,Never|Sometimes|Often|Almost Always,normal,Integration,rev,P,,,,,"0,1,2,3",,,
+cpq_05,"Over the past week, I felt able to stay with the present moment.",likert,Never|Sometimes|Often|Almost Always,normal,Presence,rev,A,,,,,"0,1,2,3",,,
+cpq_06,"Over the past week, I could get myself started on tasks when I needed to.",likert,Never|Sometimes|Often|Almost Always,normal,Engagement,rev,D,,,,,"0,1,2,3",,,
+cpq_07,"Over the past week, I stayed connected to what was happening now, even when reminded of the past.",likert,Never|Sometimes|Often|Almost Always,normal,Presence,rev,P,,,,,"0,1,2,3",,,
+cpq_08,"Over the past week, I maintained a steady inner composure through the day.",likert,Never|Sometimes|Often|Almost Always,normal,Calm,rev,S,,,,,"0,1,2,3",,,
+cpq_09,"Over the past week, I felt safe and secure in my surroundings.",likert,Never|Sometimes|Often|Almost Always,normal,Safety,rev,A,,,,,"0,1,2,3",,,
+cpq_10,"Over the past week, I moved through the day with a sense of natural ease.",likert,Never|Sometimes|Often|Almost Always,normal,Ease,rev,S,,,,,"0,1,2,3",,,
+cpq_11,"Over the past week, I moved through my day with a sense of inner safety.",likert,Never|Sometimes|Often|Almost Always,normal,Safety,rev,A,,,,,"0,1,2,3",,,
+cpq_12,"Over the past week, I reacted to sudden noises or surprises in a calm, predictable way.",likert,Never|Sometimes|Often|Almost Always,normal,Steadiness,rev,P,,,,,"0,1,2,3",,,
+cpq_13,"Over the past week, I had a sense of direction about where my life is heading.",likert,Never|Sometimes|Often|Almost Always,normal,Purpose,rev,D,,,,,"0,1,2,3",,,
+cpq_14,"Over the past week, I responded to situations in a balanced, measured way.",likert,Never|Sometimes|Often|Almost Always,normal,Steadiness,rev,S,,,,,"0,1,2,3",,,
+cpq_15,"Over the past week, I could relax my body and mind when I chose to.",likert,Never|Sometimes|Often|Almost Always,normal,Ease,rev,S,,,,,"0,1,2,3",,,
+cpq_16,"Over the past week, I felt safe in my body, even in unfamiliar situations.",likert,Never|Sometimes|Often|Almost Always,normal,Safety,rev,P,,,,,"0,1,2,3",,,
+cpq_17,"Over the past week, I felt able to experience small joys when they appeared.",likert,Never|Sometimes|Often|Almost Always,normal,Uplift,rev,D,,,,,"0,1,2,3",,,
+cpq_18,"Over the past week, I felt emotionally steady, even when plans changed suddenly.",likert,Never|Sometimes|Often|Almost Always,normal,Steadiness,rev,S,,,,,"0,1,2,3",,,
+cpq_19,"Over the past week, my body felt physically steady and comfortable.",likert,Never|Sometimes|Often|Almost Always,normal,Steadiness,rev,A,,,,,"0,1,2,3",,,
+cpq_20,"Over the past week, I stayed involved in activities that are important to me.",likert,Never|Sometimes|Often|Almost Always,normal,Engagement,rev,D,,,,,"0,1,2,3",,,
+cpq_21,"Over the past week, I felt generally positive about myself and other people.",likert,Never|Sometimes|Often|Almost Always,normal,Connection,rev,P,,,,,"0,1,2,3",,,
+cpq_22,"Over the past week, I felt like I was a person of worth and value.",likert,Never|Sometimes|Often|Almost Always,normal,Connection,rev,D,,,,,"0,1,2,3",,,
+cpq_23,"Over the past week, I was able to unwind without much effort.",likert,Never|Sometimes|Often|Almost Always,normal,Ease,rev,S,,,,,"0,1,2,3",,,
+cpq_24,"Over the past week, I could bring my focus back when my mind started to wander.",likert,Never|Sometimes|Often|Almost Always,normal,Presence,rev,A,,,,,"0,1,2,3",,,
+cpq_25,"Over the past week, I generally expected things to go smoothly.",likert,Never|Sometimes|Often|Almost Always,normal,Safety,rev,A,,,,,"0,1,2,3",,,
+cpq_26,"Over the past week, my actions felt connected to values that matter to me.",likert,Never|Sometimes|Often|Almost Always,normal,Purpose,rev,D,,,,,"0,1,2,3",,,
+submit_standalone,<p>Thank you for completing this questionnaire.</p>,submit_standalone,,,,,,,,,,,,,

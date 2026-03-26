@@ -1,0 +1,203 @@
+[[score]]
+group = "Calm"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_01",
+    "cpq_08",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Calm Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Presence"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_02",
+    "cpq_05",
+    "cpq_07",
+    "cpq_24",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Presence Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Uplift"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_03",
+    "cpq_17",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Uplift Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Integration"
+group_type = "cpq_subscale"
+questions = ["cpq_04"]
+operation = "average"
+multiplier = 1.0
+report_label = "Integration Score"
+notes = "Single item confirmed intentional"
+
+[[score]]
+group = "Engagement"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_06",
+    "cpq_20",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Engagement Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Safety"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_09",
+    "cpq_11",
+    "cpq_16",
+    "cpq_25",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Safety Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Ease"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_10",
+    "cpq_15",
+    "cpq_23",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Ease Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Steadiness"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_12",
+    "cpq_14",
+    "cpq_18",
+    "cpq_19",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Steadiness Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Purpose"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_13",
+    "cpq_26",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Purpose Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "Connection"
+group_type = "cpq_subscale"
+questions = [
+    "cpq_21",
+    "cpq_22",
+]
+operation = "average"
+multiplier = 1.0
+report_label = "Connection Score"
+notes = "Strength-based average 0-3"
+
+[[score]]
+group = "D"
+group_type = "dass_severity"
+questions = [
+    "cpq_03",
+    "cpq_06",
+    "cpq_13",
+    "cpq_17",
+    "cpq_20",
+    "cpq_22",
+    "cpq_26",
+]
+operation = "sum_x2"
+multiplier = 2.0
+band_mild = 10
+band_moderate = 14
+band_severe = 21
+band_extreme = 28
+report_label = "Depression"
+notes = "DASS-21 Depression. Normal 0-9 Mild 10-13 Moderate 14-20 Severe 21-27 Extremely Severe 28+"
+
+[[score]]
+group = "A"
+group_type = "dass_severity"
+questions = [
+    "cpq_02",
+    "cpq_05",
+    "cpq_09",
+    "cpq_11",
+    "cpq_19",
+    "cpq_24",
+    "cpq_25",
+]
+operation = "sum_x2"
+multiplier = 2.0
+band_mild = 8
+band_moderate = 10
+band_severe = 15
+band_extreme = 20
+report_label = "Anxiety"
+notes = "DASS-21 Anxiety. Normal 0-7 Mild 8-9 Moderate 10-14 Severe 15-19 Extremely Severe 20+"
+
+[[score]]
+group = "S"
+group_type = "dass_severity"
+questions = [
+    "cpq_01",
+    "cpq_08",
+    "cpq_10",
+    "cpq_14",
+    "cpq_15",
+    "cpq_18",
+    "cpq_23",
+]
+operation = "sum_x2"
+multiplier = 2.0
+band_mild = 15
+band_moderate = 19
+band_severe = 26
+band_extreme = 34
+report_label = "Stress"
+notes = "DASS-21 Stress. Normal 0-14 Mild 15-18 Moderate 19-25 Severe 26-33 Extremely Severe 34+"
+
+[[score]]
+group = "P"
+group_type = "pcptsd5"
+questions = [
+    "cpq_04",
+    "cpq_07",
+    "cpq_12",
+    "cpq_16",
+    "cpq_21",
+]
+operation = "threshold_sum"
+multiplier = 1.0
+band_extreme = 3
+threshold_logic = "gte"
+report_label = "PC-PTSD-5 Screen"
+notes = "Screen positive if sum >= 3. Report Positive or Negative."

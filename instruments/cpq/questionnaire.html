@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Calm Profile Questionnaire</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="calm.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1>Calm Profile Questionnaire</h1>
+      <progress value="100" max="100"></progress>
+      <form method="post" action="">
+        <input type="hidden" name="session_id" value="{{SESSION_ID}}">
+        <input type="hidden" name="pid" value="{{PID}}">
+        <section class="intro-standalone">
+  <img src="Calm_wide.png" style="display:block; margin:0 auto 1rem auto; max-width:80%;">
+<p>Inspired by the DASS-21 and PC-PTSD</p>
+</section>
+<section class="intro-series">
+  <img src="Calm_wide.png" style="display:block; margin:0 auto 1rem auto; max-width:80%;">
+<p>Welcome to the Calm Profile Questionnaire</p>
+<p>This will take about 10 minutes</p>
+<p>Please read each statement and choose how much the statement applied to you <b>over the past week.</b>. There are no right or wrong answers. Do not spend too much time on any statement.</p> 
+<p><em>The rating scale is as follows:</em><br />
+0 Did not apply to me at all - NEVER <br />
+1 Applied to me to some degree, or some of the time - SOMETIMES <br />
+2 Applied to me to a considerable degree, or a good part of time - OFTEN <br />
+3 Applied to me very much, or most of the time - ALMOST ALWAYS</p>
+</section>
+<section class="question-likert"><label>Over the past week, I could bring myself back to a calm state when things were busy.</label><fieldset><label><input type="radio" name="cpq_01" value="0"> Never</label><label><input type="radio" name="cpq_01" value="1"> Sometimes</label><label><input type="radio" name="cpq_01" value="2"> Often</label><label><input type="radio" name="cpq_01" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I could keep my attention gently on what I was doing.</label><fieldset><label><input type="radio" name="cpq_02" value="0"> Never</label><label><input type="radio" name="cpq_02" value="1"> Sometimes</label><label><input type="radio" name="cpq_02" value="2"> Often</label><label><input type="radio" name="cpq_02" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I noticed and appreciated positive moments in my day.</label><fieldset><label><input type="radio" name="cpq_03" value="0"> Never</label><label><input type="radio" name="cpq_03" value="1"> Sometimes</label><label><input type="radio" name="cpq_03" value="2"> Often</label><label><input type="radio" name="cpq_03" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I could think about past difficult events without feeling overwhelmed.</label><fieldset><label><input type="radio" name="cpq_04" value="0"> Never</label><label><input type="radio" name="cpq_04" value="1"> Sometimes</label><label><input type="radio" name="cpq_04" value="2"> Often</label><label><input type="radio" name="cpq_04" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt able to stay with the present moment.</label><fieldset><label><input type="radio" name="cpq_05" value="0"> Never</label><label><input type="radio" name="cpq_05" value="1"> Sometimes</label><label><input type="radio" name="cpq_05" value="2"> Often</label><label><input type="radio" name="cpq_05" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I could get myself started on tasks when I needed to.</label><fieldset><label><input type="radio" name="cpq_06" value="0"> Never</label><label><input type="radio" name="cpq_06" value="1"> Sometimes</label><label><input type="radio" name="cpq_06" value="2"> Often</label><label><input type="radio" name="cpq_06" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I stayed connected to what was happening now, even when reminded of the past.</label><fieldset><label><input type="radio" name="cpq_07" value="0"> Never</label><label><input type="radio" name="cpq_07" value="1"> Sometimes</label><label><input type="radio" name="cpq_07" value="2"> Often</label><label><input type="radio" name="cpq_07" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I maintained a steady inner composure through the day.</label><fieldset><label><input type="radio" name="cpq_08" value="0"> Never</label><label><input type="radio" name="cpq_08" value="1"> Sometimes</label><label><input type="radio" name="cpq_08" value="2"> Often</label><label><input type="radio" name="cpq_08" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt safe and secure in my surroundings.</label><fieldset><label><input type="radio" name="cpq_09" value="0"> Never</label><label><input type="radio" name="cpq_09" value="1"> Sometimes</label><label><input type="radio" name="cpq_09" value="2"> Often</label><label><input type="radio" name="cpq_09" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I moved through the day with a sense of natural ease.</label><fieldset><label><input type="radio" name="cpq_10" value="0"> Never</label><label><input type="radio" name="cpq_10" value="1"> Sometimes</label><label><input type="radio" name="cpq_10" value="2"> Often</label><label><input type="radio" name="cpq_10" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I moved through my day with a sense of inner safety.</label><fieldset><label><input type="radio" name="cpq_11" value="0"> Never</label><label><input type="radio" name="cpq_11" value="1"> Sometimes</label><label><input type="radio" name="cpq_11" value="2"> Often</label><label><input type="radio" name="cpq_11" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I reacted to sudden noises or surprises in a calm, predictable way.</label><fieldset><label><input type="radio" name="cpq_12" value="0"> Never</label><label><input type="radio" name="cpq_12" value="1"> Sometimes</label><label><input type="radio" name="cpq_12" value="2"> Often</label><label><input type="radio" name="cpq_12" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I had a sense of direction about where my life is heading.</label><fieldset><label><input type="radio" name="cpq_13" value="0"> Never</label><label><input type="radio" name="cpq_13" value="1"> Sometimes</label><label><input type="radio" name="cpq_13" value="2"> Often</label><label><input type="radio" name="cpq_13" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I responded to situations in a balanced, measured way.</label><fieldset><label><input type="radio" name="cpq_14" value="0"> Never</label><label><input type="radio" name="cpq_14" value="1"> Sometimes</label><label><input type="radio" name="cpq_14" value="2"> Often</label><label><input type="radio" name="cpq_14" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I could relax my body and mind when I chose to.</label><fieldset><label><input type="radio" name="cpq_15" value="0"> Never</label><label><input type="radio" name="cpq_15" value="1"> Sometimes</label><label><input type="radio" name="cpq_15" value="2"> Often</label><label><input type="radio" name="cpq_15" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt safe in my body, even in unfamiliar situations.</label><fieldset><label><input type="radio" name="cpq_16" value="0"> Never</label><label><input type="radio" name="cpq_16" value="1"> Sometimes</label><label><input type="radio" name="cpq_16" value="2"> Often</label><label><input type="radio" name="cpq_16" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt able to experience small joys when they appeared.</label><fieldset><label><input type="radio" name="cpq_17" value="0"> Never</label><label><input type="radio" name="cpq_17" value="1"> Sometimes</label><label><input type="radio" name="cpq_17" value="2"> Often</label><label><input type="radio" name="cpq_17" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt emotionally steady, even when plans changed suddenly.</label><fieldset><label><input type="radio" name="cpq_18" value="0"> Never</label><label><input type="radio" name="cpq_18" value="1"> Sometimes</label><label><input type="radio" name="cpq_18" value="2"> Often</label><label><input type="radio" name="cpq_18" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, my body felt physically steady and comfortable.</label><fieldset><label><input type="radio" name="cpq_19" value="0"> Never</label><label><input type="radio" name="cpq_19" value="1"> Sometimes</label><label><input type="radio" name="cpq_19" value="2"> Often</label><label><input type="radio" name="cpq_19" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I stayed involved in activities that are important to me.</label><fieldset><label><input type="radio" name="cpq_20" value="0"> Never</label><label><input type="radio" name="cpq_20" value="1"> Sometimes</label><label><input type="radio" name="cpq_20" value="2"> Often</label><label><input type="radio" name="cpq_20" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt generally positive about myself and other people.</label><fieldset><label><input type="radio" name="cpq_21" value="0"> Never</label><label><input type="radio" name="cpq_21" value="1"> Sometimes</label><label><input type="radio" name="cpq_21" value="2"> Often</label><label><input type="radio" name="cpq_21" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I felt like I was a person of worth and value.</label><fieldset><label><input type="radio" name="cpq_22" value="0"> Never</label><label><input type="radio" name="cpq_22" value="1"> Sometimes</label><label><input type="radio" name="cpq_22" value="2"> Often</label><label><input type="radio" name="cpq_22" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I was able to unwind without much effort.</label><fieldset><label><input type="radio" name="cpq_23" value="0"> Never</label><label><input type="radio" name="cpq_23" value="1"> Sometimes</label><label><input type="radio" name="cpq_23" value="2"> Often</label><label><input type="radio" name="cpq_23" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I could bring my focus back when my mind started to wander.</label><fieldset><label><input type="radio" name="cpq_24" value="0"> Never</label><label><input type="radio" name="cpq_24" value="1"> Sometimes</label><label><input type="radio" name="cpq_24" value="2"> Often</label><label><input type="radio" name="cpq_24" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, I generally expected things to go smoothly.</label><fieldset><label><input type="radio" name="cpq_25" value="0"> Never</label><label><input type="radio" name="cpq_25" value="1"> Sometimes</label><label><input type="radio" name="cpq_25" value="2"> Often</label><label><input type="radio" name="cpq_25" value="3"> Almost Always</label></fieldset></section>
+<section class="question-likert"><label>Over the past week, my actions felt connected to values that matter to me.</label><fieldset><label><input type="radio" name="cpq_26" value="0"> Never</label><label><input type="radio" name="cpq_26" value="1"> Sometimes</label><label><input type="radio" name="cpq_26" value="2"> Often</label><label><input type="radio" name="cpq_26" value="3"> Almost Always</label></fieldset></section>
+<section class="submit-standalone">
+  <p>Thank you for completing this questionnaire.</p>
+</section>
+
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+  </body>
+</html>
